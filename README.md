@@ -1,221 +1,68 @@
-# 💫 About Me:
-🎓 Software Engineering student at COMSATS University Islamabad, Class of 2027.<br>🌱 Currently learning Machine Learning, Data Structures, Algorithms, and Web Development.<br>💻 Interested in solving real-world problems with elegant code solutions.<br>🚀 Passionate about open-source contribution and collaborative development.<br>🔥 Problem solver with a love for clean code and best practices.<br>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shamy8858"><img src="https://www.gitskins.com/api/section/hero?username=shamy8858&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153752843%3Fu%3Dd525f4fddfbebd7e2a8c9898c3bb2646f27b0a08%26v%3D4" alt="shamy8858 hero visual" /></a>
+</p>
 
-## 🌐 Connect With Me:
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamykhan8858@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shamykhan8858)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ShAmy8858)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShAmy8858)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=web&logoColor=white)](https://shamy8858.dev)
+<p align="center"><b>Ihtisham Ul Islam</b> · Frontend or full-stack engineer<br/><sub>Software Engineer</sub></p>
 
----
+<p align="center"><a href="https://github.com/shamy8858">GitHub</a> · <a href="https://ihtisham-portfolio-lac.vercel.app/">Website</a></p>
 
-# 💻 Tech Stack:
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-## 🔤 Languages
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%23005C7B.svg?style=for-the-badge&logo=sql&logoColor=white)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=shamy8858&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153752843%3Fu%3Dd525f4fddfbebd7e2a8c9898c3bb2646f27b0a08%26v%3D4" alt="shamy8858 projects visual" />
+</p>
 
-## 🛠️ Frameworks & Libraries
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+- [ShAmy8858](https://github.com/ShAmy8858/ShAmy8858) · ★ 1
+- [marginalia](https://github.com/ShAmy8858/marginalia) · ★ 0 — Answers from the GitLab Handbook with every sentence cited in the margin. FastAPI, pgvector, Next.js
+- [parley](https://github.com/ShAmy8858/parley) · ★ 0 — A lead-qualifying chat agent for a demo solar installer: English and Roman Urdu, a lead record that 
+- [campus-lost-and-found-releases](https://github.com/ShAmy8858/campus-lost-and-found-releases) · ★ 0 — Android APK releases of Campus Lost &amp; Found (app binaries only; source code is private)
+- [recipe-box](https://github.com/ShAmy8858/recipe-box) · ★ 0 — Flutter Mobile Application Development semester project: recipes, favorites, pantry matching, local 
+- [HALO_FYP_v8](https://github.com/ShAmy8858/HALO_FYP_v8) · ★ 0 — This is the version of HALO project which i have presented to the Evaluation Committee at University
 
-## 🗄️ Databases & Backend
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+</details>
 
-## 🧠 ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-## 🛠️ Tools & Platforms
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=shamy8858&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153752843%3Fu%3Dd525f4fddfbebd7e2a8c9898c3bb2646f27b0a08%26v%3D4" alt="shamy8858 stack visual" />
+</p>
 
----
+</details>
 
-# 🎯 Featured Projects
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-### 📌 E-Commerce Platform
-**Description:** A full-stack e-commerce application with user authentication, product management, and payment integration.<br>
-**Tech Stack:** React, Node.js, Express, MongoDB, Stripe<br>
-**Features:** 
-- User authentication & authorization
-- Product catalog with filtering & search
-- Shopping cart & checkout system
-- Payment processing with Stripe
-- Admin dashboard for order management
-**Link:** [View Project](https://github.com/ShAmy8858/ecommerce-platform)
+<b>8</b> public repositories, <b>1</b> stars, <b>976</b> contributions in the last year, a longest streak of <b>6</b> days and <b>0</b> followers.
 
-### 📌 Machine Learning Predictive Model
-**Description:** A predictive analytics model using machine learning to forecast housing prices based on various features.<br>
-**Tech Stack:** Python, Pandas, Scikit-learn, NumPy, Matplotlib<br>
-**Features:**
-- Data preprocessing & feature engineering
-- Model training & hyperparameter tuning
-- Performance evaluation & visualization
-- Regression analysis & prediction accuracy
-**Link:** [View Project](https://github.com/ShAmy8858/ml-housing-prediction)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=shamy8858&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153752843%3Fu%3Dd525f4fddfbebd7e2a8c9898c3bb2646f27b0a08%26v%3D4" alt="shamy8858 stats visual" />
+</p>
 
-### 📌 Task Management Application
-**Description:** A collaborative task management web app with real-time updates and team collaboration features.<br>
-**Tech Stack:** React, Node.js, Firebase, Redux<br>
-**Features:**
-- Real-time task updates
-- Team collaboration & sharing
-- Task priority & deadline management
-- Notification system
-- Dark mode support
-**Link:** [View Project](https://github.com/ShAmy8858/task-manager-app)
+</details>
 
-### 📌 Weather Forecast API
-**Description:** RESTful API for weather data retrieval with caching and multiple data source integration.<br>
-**Tech Stack:** Node.js, Express, PostgreSQL, Redis<br>
-**Features:**
-- Real-time weather data
-- Location-based forecasting
-- Caching mechanism for performance
-- Historical weather data storage
-- API rate limiting & security
-**Link:** [View Project](https://github.com/ShAmy8858/weather-api)
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-### 📌 Data Structure Visualizer
-**Description:** Interactive tool to visualize and learn various data structures and algorithms.<br>
-**Tech Stack:** JavaScript, React, D3.js, Canvas API<br>
-**Features:**
-- Visual representation of data structures
-- Step-by-step algorithm execution
-- Interactive animations
-- Code snippets for reference
-**Link:** [View Project](https://github.com/ShAmy8858/dsa-visualizer)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=shamy8858&theme=neon" alt="shamy8858 contribution activity" />
+</p>
 
-### 📌 Social Media Analytics Dashboard
-**Description:** Analytics dashboard for tracking social media metrics and engagement analysis.<br>
-**Tech Stack:** React, Chart.js, Node.js, MongoDB<br>
-**Features:**
-- Real-time analytics tracking
-- Interactive charts & graphs
-- Engagement metrics analysis
-- Export data functionality
-**Link:** [View Project](https://github.com/ShAmy8858/social-analytics)
+</details>
 
----
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-# 💡 Skills & Expertise
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=shamy8858&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153752843%3Fu%3Dd525f4fddfbebd7e2a8c9898c3bb2646f27b0a08%26v%3D4" alt="shamy8858 social visual" />
+</p>
 
-## 🎯 Core Competencies
-- **Problem Solving:** Competitive programming, algorithmic thinking, optimization
-- **Data Structures:** Arrays, Linked Lists, Trees, Graphs, Heaps, Hash Tables
-- **Algorithms:** Sorting, Searching, Dynamic Programming, Greedy, Backtracking
-- **Software Development:** OOPS, Design Patterns, Clean Code, SOLID Principles
-- **Database Design:** Schema design, normalization, query optimization, indexing
+</details>
 
-## 🌐 Web Development
-- **Frontend:** HTML5, CSS3, JavaScript ES6+, React, Redux, Responsive Design
-- **Backend:** Node.js, Express.js, RESTful APIs, Authentication & Authorization
-- **Full-Stack:** End-to-end application development, deployment, scalability
-- **UI/UX:** User-centered design, accessibility, performance optimization
-
-## 🤖 Machine Learning & AI
-- **Data Analysis:** Exploratory data analysis, data cleaning, feature engineering
-- **Model Development:** Supervised/Unsupervised learning, regression, classification
-- **Libraries:** TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-- **Techniques:** Neural Networks, Decision Trees, K-Means, Random Forest
-
-## 💾 Database Management
-- **Relational:** MySQL, PostgreSQL, query optimization, indexing strategies
-- **NoSQL:** MongoDB, document modeling, sharding, replication
-- **Caching:** Redis, in-memory caching, cache invalidation strategies
-
-## 🛠️ DevOps & Tools
-- **Version Control:** Git, GitHub, branching strategies, collaborative workflow
-- **Containerization:** Docker, container orchestration, deployment
-- **API Testing:** Postman, REST API testing, API documentation
-- **Environments:** Linux/Unix, terminal proficiency, SSH, command-line tools
-
-## 📊 Soft Skills
-- **Communication:** Clear documentation, technical writing, presentation skills
-- **Collaboration:** Team work, code reviews, mentoring, agile methodologies
-- **Project Management:** Planning, estimation, deadline management, prioritization
-- **Continuous Learning:** Staying updated with latest technologies and best practices
-
----
-
-# 📈 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ShAmy8858&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ShAmy8858&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShAmy8858&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ShAmy8858&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-# 📚 Learning & Development
-
-## 🎓 Current Learning Path
-- 🤖 Advanced Machine Learning & Deep Learning
-- ☁️ Cloud Computing (AWS, Azure, GCP)
-- 📱 Mobile App Development (React Native, Flutter)
-- 🔐 Cybersecurity & Ethical Hacking
-- 🚀 Advanced DevOps & CI/CD Pipelines
-
-## 📖 Knowledge Areas
-- Software Architecture & System Design
-- Microservices & Distributed Systems
-- GraphQL & Advanced API Design
-- Testing & Quality Assurance
-- Performance Optimization & Scalability
-
----
-
-# 🌟 Achievements & Highlights
-
-- ⭐ Contributed to multiple open-source projects
-- 🏅 Competitive programmer with strong algorithmic skills
-- 🎖️ Published technical articles on development topics
-- 🔗 Built production-ready applications with thousands of users
-- 🚀 Mentored junior developers in coding best practices
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ShAmy8858&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-<div align="center">
-
-## 🤝 Open to Opportunities
-
-I'm always interested in:
-- 💼 Freelance projects and collaborations
-- 🎓 Mentoring and knowledge sharing
-- 🚀 Full-time positions in software engineering
-- 🌐 Open-source contributions
-
-**Feel free to reach out and let's build something amazing together!**
-
-[![](https://visitcount.itsvg.in/api?id=ShAmy8858&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center"><sub>Ihtisham Ul Islam · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shamy8858">GitSkins</a></sub></p>
